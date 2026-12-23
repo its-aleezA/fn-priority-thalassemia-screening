@@ -235,8 +235,8 @@ For the final published methodology and results, refer to the IEEE ICOSST 2026 p
 
 ## Authors & Acknowledgements
 
-**Aleeza Rizwan** | [GitHub](https://github.com/its-aleezA) | ex-Research Intern @ BRISC
-**Rohan Arshad** | [GitHub](https://github.com/Rohan-Arshad) | ex-Research Intern @ BRISC
+- **Aleeza Rizwan** | [GitHub](https://github.com/its-aleezA) | ex-Research Intern @ BRISC
+- **Rohan Arshad** | [GitHub](https://github.com/Rohan-Arshad) | ex-Research Intern @ BRISC
 
 **Co-authors:**
 - Muhammad Usman Akram
